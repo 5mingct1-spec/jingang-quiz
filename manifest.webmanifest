@@ -1,0 +1,17 @@
+{
+  "name": "金剛經線上刷題",
+  "short_name": "金剛刷題",
+  "description": "大乘解行研經班海外班《金剛經》練習與模擬測驗",
+  "lang": "zh-Hant",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#190820",
+  "theme_color": "#190820",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
